@@ -1,0 +1,14 @@
+{
+  "name": "scenario-d-cvss",
+  "version": "1.0.0",
+  "description": "Scenario D: CVSS BLOCK path - semver@7.5.1 CVE-2022-25883 (CVSS 7.5 High)",
+  "main": "index.js",
+  "dependencies": {
+    "express": "4.22.3",
+    "lodash": "4.18.1",
+    "axios": "1.22.0",
+    "dotenv": "16.6.1",
+    "cors": "2.8.6",
+    "semver": "7.5.1"
+  }
+}
